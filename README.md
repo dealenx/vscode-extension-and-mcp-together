@@ -1,12 +1,12 @@
-# Hello World Sample
+# VS Code Extension with MCP Tools for Copilot Chat
 
-This is a Hello World example that shows you how to use VS Code API.
+This example demonstrates how a VS Code extension can add MCP (Model Context Protocol) tools that integrate with GitHub Copilot Chat. The extension exposes custom tools that can be invoked directly from Copilot Chat, allowing AI-powered interactions with your extension's functionality.
 
 Guide for this sample: https://code.visualstudio.com/api/get-started/your-first-extension.
 
 ## Demo
 
-![demo](demo.gif)
+![demo](example.png)
 
 ## VS Code API
 
